@@ -4,7 +4,34 @@
 <title>Juan – Libro con pictogramas</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css"></head><body>
+<link rel="stylesheet" href="css/styles.css">
+<style>
+@media (max-width:800px) and (min-height:501px){
+  /* Slide más alto: el texto cabe y las fotos conservan su tamaño de siempre */
+  .in.wideview{aspect-ratio:1440/2100;height:auto}
+
+  /* Texto grande y legible, sin tapar la foto que asoma a la derecha */
+  .in.wideview .txt{
+    --u:calc(100cqw/720);
+    width:76cqw!important;height:auto!important;
+    padding:8cqw 5cqw 5cqw;
+  }
+  .in.wideview .pics .pic{width:calc(100*var(--u));height:calc(100*var(--u))}
+  .in.wideview .pl .cp{font-size:calc(var(--w)*.09*var(--u))}
+  .in.wideview .pl.dim{opacity:.06}
+
+  /* Foto ampliada de San Pablo arriba y el diálogo debajo */
+  .in.wideview .pl.z#pfin,
+  .in.wideview .pl.z#pfin:hover{
+    left:calc(2160*var(--u));top:calc(560*var(--u));
+    transform:translate(-50%,-50%) rotate(0deg) scale(1.5);
+  }
+  .in.wideview .dlg{
+    --u:calc(100cqw/720);
+    left:calc(100cqw + 5.5cqw);top:78.5cqw;width:89cqw;transform:none;
+  }
+}
+</style></head><body>
 <p class="live" id="live" aria-live="polite"></p>
 
 <!-- PÁGINA 1 -->
