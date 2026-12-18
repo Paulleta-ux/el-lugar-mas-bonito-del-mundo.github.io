@@ -1,8 +1,8 @@
 /* ==========================================================
    responsive.css  —  cargar DESPUÉS de styles.css
    Breakpoints:
-   · Móvil vertical ........ (max-width:800px) and (orientation:portrait)
-   · Móvil horizontal ...... (max-height:500px) and (orientation:landscape)
+   · Estrecho (móvil/ventana angosta) ... (max-width:800px) and (min-height:501px)
+   · Pantalla baja (móvil horizontal) ... (max-height:500px)
    · Resto ................. diseño original (escala por unidades --u)
    ========================================================== */
 
@@ -18,7 +18,7 @@ h1{overflow-wrap:break-word}
 /* ==========================================================
    MÓVIL VERTICAL
    ========================================================== */
-@media (max-width:800px) and (orientation:portrait){
+@media (max-width:800px) and (min-height:501px){
 
   /* ---- Página 4 (paseo): lienzo alto en vez de panorámico ----
      Las fotos se colocan por JS en unidades de 1440 de ancho; aquí el
@@ -65,7 +65,7 @@ h1{overflow-wrap:break-word}
 /* ==========================================================
    MÓVIL HORIZONTAL (pantalla baja)
    ========================================================== */
-@media (max-height:500px) and (orientation:landscape){
+@media (max-height:500px){
 
   /* Páginas 1-3: dos columnas, ancho completo y scroll vertical */
   .slide{width:100%;aspect-ratio:auto}

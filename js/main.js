@@ -144,7 +144,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!ov.hidden)
  /* Dos composiciones, en unidades de 1440 de ancho: [x, y, ancho]
     · wide: panorámica (escritorio, tableta, móvil horizontal)
     · tall: lienzo alto (móvil vertical, ver responsive.css) */
- var mq=window.matchMedia("(max-width:800px) and (orientation:portrait)");
+ var mq=window.matchMedia("(max-width:800px) and (min-height:501px)");
  var LAY={
   wide:{pos:{p1:[1380,640,400],p2:[1640,270,300],pfin:[2060,580,520],p4:[2540,270,360],p5b:[2660,800,250]},
         tapa:{p2:[1930,420,380],p4:[2200,400,380],p1:[1920,740,400],p5b:[2200,740,340]}},
